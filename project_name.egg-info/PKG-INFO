@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: project-name
+Version: 0.1.0
+Summary: Short description of the project
+Author-email: Your Name <you@example.com>
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: pandas
+Requires-Dist: matplotlib
+
+A good README.md is short but complete:
+
+What the project does (1–3 sentences)
+
+Installation (exact commands)
+
+Quickstart (one command to run something)
+
+Repo structure (optional but useful)
+
+Reproducibility notes (data, seeds, hardware)
+
+Citation (optional)
